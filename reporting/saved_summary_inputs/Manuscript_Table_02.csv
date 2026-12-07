@@ -1,0 +1,9 @@
+Component,Implemented setting
+Session and valuation,09:15–15:30; valuation at 15:20; primary sampling every 5 minutes
+Other constructed sampling grids,"1, 10 and 15 minutes; the forecasting and principal proxy analysis uses the 5-minute grid"
+Endpoint freshness,Most recent closing observation no more than 1 minute before a nominal grid point
+Ordinary missing intervals,Maximum consecutive source gap 10 minutes; primary retained-path bridge limit 15 minutes
+Event windows,"13 March 2020, 09:22–10:22; 23 March 2020, 09:59–10:58; observed anchors within 2 minutes of declared boundaries"
+Maturity and strike eligibility,Principal 7–35 calendar days; stress 1–6 days; at least 5 distinct strikes per option side; maximum log-strike gap 0.04
+Rate and forward scenarios,"Annual continuously compounded rates 0, 0.04, 0.06, 0.08 and 0.10; reference 0.06; relative forward changes −0.001, 0 and 0.001"
+Price and tail scenarios,"Absolute price allowance 0.05 index points; relative time-value allowances 0, 0.01 and 0.03; tail fractions 0.25 and 0.75"

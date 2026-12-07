@@ -1,0 +1,25 @@
+# Local research inputs and generated runs
+local_data/
+Finance_Revision_2_1_1_Output/
+cache/
+extracted/
+logs/
+*.mat
+*.zip
+*.asv
+*.m~
+# Reporting exports
+reporting/generated/
+reporting/figures/*
+!reporting/figures/.gitkeep
+# Python and environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.DS_Store
+Thumbs.db
+# Original optional checks write local reports
+matlab/revision_2_1_1/LEGACY_REFERENCE_CHECKS.json
+matlab/revision_2_1_1/VALIDATION_21.json

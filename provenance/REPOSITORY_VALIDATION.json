@@ -1,0 +1,28 @@
+{
+  "revision_numerical": {
+    "failing_BS_test_raw_violation": 7.105427357601002e-15,
+    "failing_BS_test_roundoff_guard": 9.094947017729282e-13,
+    "feasible_BS_projection_repair": 0.0,
+    "scaled_LP_max_endpoint_spread": 1.3877787807814457e-17,
+    "tail_point_objective_error": 9.107298248878237e-18,
+    "negative_raw_projection_retained": -0.000999999999999999,
+    "failure_denominator_check": true,
+    "synthetic_lp_residual_last_scale": 2.7755575615628914e-17
+  },
+  "legacy_numerical": {
+    "known_linear_mean_error": 8.673617379884035e-19,
+    "complete_grid_error": 0.0,
+    "indicative_price_invariance_error": 0.0,
+    "CIR_surrogate_mean_zscore": -0.3740460589067017,
+    "repair_envelope_feasible": true,
+    "synthetic_max_added_budget": 0.13242969654687997,
+    "MATLAB_runtime_executed": false
+  },
+  "compact_and_original_run_reporting_agree": true,
+  "analysis_revision": "2.1.1",
+  "matched_execution_source_files": 39,
+  "MATLAB_execution_during_packaging": false,
+  "Python_source_compilation": "passed",
+  "manuscript_table_panels_exported": 17,
+  "publication_estimation_changed": false
+}

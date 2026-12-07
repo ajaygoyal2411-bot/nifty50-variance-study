@@ -1,0 +1,19 @@
+{
+  "MATLAB_runtime_executed": false,
+  "scope": "Independent numerical reference and static checks; user-side MATLAB startup tests remain required",
+  "numerical": {
+    "failing_BS_test_raw_violation": 7.105427357601002e-15,
+    "failing_BS_test_roundoff_guard": 9.094947017729282e-13,
+    "feasible_BS_projection_repair": 0.0,
+    "scaled_LP_max_endpoint_spread": 1.3877787807814457e-17,
+    "tail_point_objective_error": 9.107298248878237e-18,
+    "negative_raw_projection_retained": -0.000999999999999999,
+    "failure_denominator_check": true,
+    "synthetic_lp_residual_last_scale": 2.7755575615628914e-17
+  },
+  "static": {
+    "MATLAB_files_grammar_parsed": 40,
+    "grammar_errors": [],
+    "unresolved_package_calls": []
+  }
+}

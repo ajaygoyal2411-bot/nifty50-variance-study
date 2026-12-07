@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500pt" height="610pt" viewBox="0 0 500 610">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="black"/></marker></defs>
+<rect width="500" height="610" fill="white"/>
+<polyline points="210,42 166,73" fill="none" stroke="black" stroke-width="1" marker-end="url(#arrow)"/>
+<polyline points="300,42 420,73" fill="none" stroke="black" stroke-width="1" marker-end="url(#arrow)"/>
+<polyline points="82,117 82,148" fill="none" stroke="black" stroke-width="1" marker-end="url(#arrow)"/>
+<polyline points="250,117 250,148" fill="none" stroke="black" stroke-width="1" marker-end="url(#arrow)"/>
+<polyline points="420,117 420,148" fill="none" stroke="black" stroke-width="1" marker-end="url(#arrow)"/>
+<polyline points="82,192 82,228" fill="none" stroke="black" stroke-width="1" marker-end="url(#arrow)"/>
+<polyline points="250,192 250,228" fill="none" stroke="black" stroke-width="1" marker-end="url(#arrow)"/>
+<polyline points="420,192 420,228" fill="none" stroke="black" stroke-width="1" marker-end="url(#arrow)"/>
+<polyline points="82,272 82,308" fill="none" stroke="black" stroke-width="1" marker-end="url(#arrow)"/>
+<polyline points="250,272 250,308" fill="none" stroke="black" stroke-width="1" marker-end="url(#arrow)"/>
+<polyline points="82,352 82,367 90,367 90,382" fill="none" stroke="black" stroke-width="1" marker-end="url(#arrow)"/>
+<polyline points="250,352 250,382" fill="none" stroke="black" stroke-width="1" marker-end="url(#arrow)"/>
+<polyline points="82,272 82,287 2,287 2,490 10,490" fill="none" stroke="black" stroke-width="1" marker-end="url(#arrow)"/>
+<polyline points="250,438 250,462" fill="none" stroke="black" stroke-width="1" marker-end="url(#arrow)"/>
+<polyline points="154,490 178,490" fill="none" stroke="black" stroke-width="1" marker-end="url(#arrow)"/>
+<polyline points="82,512 82,535 125,535 125,550" fill="none" stroke="black" stroke-width="1" marker-end="url(#arrow)"/>
+<polyline points="250,518 250,550" fill="none" stroke="black" stroke-width="1" marker-end="url(#arrow)"/>
+<polyline points="420,272 420,535 385,535 385,550" fill="none" stroke="black" stroke-width="1" marker-end="url(#arrow)"/>
+<rect x="165.0" y="8.0" width="170" height="34" fill="white" stroke="black" stroke-width="1"/>
+<text x="250" y="25.0" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman" font-size="12">Research design</text>
+<rect x="16.0" y="73.0" width="300" height="44" fill="white" stroke="black" stroke-width="1"/>
+<text x="166" y="88.0" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman" font-size="12">One-minute spot and option data</text>
+<text x="166" y="102.0" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman" font-size="12">Quality and timing screening</text>
+<rect x="345.0" y="73.0" width="150" height="44" fill="white" stroke="black" stroke-width="1"/>
+<text x="420" y="88.0" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman" font-size="12">Controlled experiments</text>
+<text x="420" y="102.0" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman" font-size="12">Known mean targets</text>
+<rect x="10.0" y="148.0" width="144" height="44" fill="white" stroke="black" stroke-width="1"/>
+<text x="82" y="163.0" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman" font-size="12">Observed-endpoint payoffs</text>
+<text x="82" y="177.0" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman" font-size="12">Prefix and future outcomes</text>
+<rect x="178.0" y="148.0" width="144" height="44" fill="white" stroke="black" stroke-width="1"/>
+<text x="250" y="163.0" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman" font-size="12">Cross-strike option data</text>
+<text x="250" y="177.0" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman" font-size="12">Forward and price screening</text>
+<rect x="345.0" y="148.0" width="150" height="44" fill="white" stroke="black" stroke-width="1"/>
+<text x="420" y="163.0" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman" font-size="12">Independent calibration</text>
+<text x="420" y="177.0" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman" font-size="12">and final histories</text>
+<rect x="10.0" y="228.0" width="144" height="44" fill="white" stroke="black" stroke-width="1"/>
+<text x="82" y="243.0" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman" font-size="12">Chronological fitting</text>
+<text x="82" y="257.0" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman" font-size="12">Matured outcomes only</text>
+<rect x="178.0" y="228.0" width="144" height="44" fill="white" stroke="black" stroke-width="1"/>
+<text x="250" y="243.0" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman" font-size="12">Admissible price curves</text>
+<text x="250" y="257.0" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman" font-size="12">Price and tail scenarios</text>
+<rect x="345.0" y="228.0" width="150" height="44" fill="white" stroke="black" stroke-width="1"/>
+<text x="420" y="243.0" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman" font-size="12">Interval coverage</text>
+<text x="420" y="257.0" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman" font-size="12">Widths and failures</text>
+<rect x="10.0" y="308.0" width="144" height="44" fill="white" stroke="black" stroke-width="1"/>
+<text x="82" y="323.0" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman" font-size="12">Raw payoff projections</text>
+<text x="82" y="337.0" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman" font-size="12">Parameter intervals</text>
+<rect x="178.0" y="308.0" width="144" height="44" fill="white" stroke="black" stroke-width="1"/>
+<text x="250" y="323.0" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman" font-size="12">Scenario completeness</text>
+<text x="250" y="337.0" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman" font-size="12">Complete option envelopes</text>
+<rect x="31.0" y="382.0" width="270" height="56" fill="white" stroke="black" stroke-width="1"/>
+<text x="166" y="396.0" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman" font-size="12">Conditional proxy gaps</text>
+<text x="166" y="410.0" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman" font-size="12">Combine complete envelopes</text>
+<text x="166" y="424.0" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman" font-size="12">and projection intervals</text>
+<rect x="10.0" y="468.0" width="144" height="44" fill="white" stroke="black" stroke-width="1"/>
+<text x="82" y="483.0" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman" font-size="12">Forecast comparisons</text>
+<text x="82" y="497.0" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman" font-size="12">Dependent loss tests</text>
+<rect x="178.0" y="462.0" width="144" height="56" fill="white" stroke="black" stroke-width="1"/>
+<text x="250" y="476.0" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman" font-size="12">Sensitivity and influence</text>
+<text x="250" y="490.0" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman" font-size="12">Degradation, timing and</text>
+<text x="250" y="504.0" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman" font-size="12">matched comparisons</text>
+<rect x="80.0" y="550.0" width="340" height="50" fill="white" stroke="black" stroke-width="1"/>
+<text x="250" y="568.0" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman" font-size="12">Interpretation and reporting</text>
+<text x="250" y="582.0" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman" font-size="12">Measurement, forecasts and uncertainty</text>
+</svg>

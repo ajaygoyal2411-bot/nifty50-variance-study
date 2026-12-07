@@ -1,0 +1,40 @@
+{
+  "cohort": "Principal complete-scenario panels, fixed cohort and raw physical projection",
+  "summary": [
+    {
+      "year": 2018,
+      "n": 167,
+      "primary_mean_gap": 0.0012183394308269515,
+      "alternative_mean_gap": 0.0006413288008090128,
+      "primary_median_gap": 0.000854198828623164,
+      "alternative_median_gap": 0.0004168763370295441
+    },
+    {
+      "year": 2019,
+      "n": 206,
+      "primary_mean_gap": 0.00142206143541573,
+      "alternative_mean_gap": 0.0006859358052279283,
+      "primary_median_gap": 0.000798119673630229,
+      "alternative_median_gap": 0.00045221866962751294
+    },
+    {
+      "year": 2020,
+      "n": 120,
+      "primary_mean_gap": 0.01295793796386022,
+      "alternative_mean_gap": 0.005422069905750851,
+      "primary_median_gap": 0.00110548898288541,
+      "alternative_median_gap": 0.000395289478510406
+    }
+  ],
+  "influential_panel": {
+    "Origin": "30-Mar-2020 15:20:00",
+    "Expiry": "30-Apr-2020 15:30:00",
+    "Year": 2020,
+    "PrimaryGap": 0.965425723872995,
+    "AlternativeGap": 0.34748343138024307,
+    "PrimaryPoint": 0.969860649781055,
+    "AlternativePoint": 0.351918357288303,
+    "PrimaryAlpha": 1.04226123042514,
+    "AlternativeAlpha": 1.12678369127542
+  }
+}

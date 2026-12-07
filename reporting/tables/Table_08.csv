@@ -1,0 +1,11 @@
+Condition,Records,Usable (%),Reference inclusion given usability (%),Joint usability and inclusion (%),Mean width,Point-sign agreement (%)
+Remove 10% of strikes,850,96.2,86.6,83.3,0.003071,97.7
+Remove 25% of strikes,850,89.3,74.2,66.2,0.002253,96.8
+Remove 50% of strikes,850,57.4,53.3,30.6,0.000582,97.7
+Alternating strikes,17,88.2,40.0,35.3,0.000687,100.0
+Trim both strike wings,17,94.1,50.0,47.1,0.000718,100.0
+Price perturbation,850,95.5,87.1,83.2,0.002545,100.0
+One-minute staleness,17,88.2,73.3,64.7,0.000831,100.0
+Three-minute staleness,17,88.2,73.3,64.7,0.000753,100.0
+Five-minute staleness,17,94.1,62.5,58.8,0.001474,93.8
+Combined degradation,850,54.1,46.5,25.2,0.000596,98.9

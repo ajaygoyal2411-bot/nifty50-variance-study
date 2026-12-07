@@ -1,0 +1,3 @@
+-r requirements-reporting.txt
+scipy==1.17.0
+# Optional original grammar checks additionally import tree-sitter and tree-sitter-matlab.

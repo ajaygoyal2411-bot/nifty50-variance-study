@@ -1,0 +1,175 @@
+{
+  "version": "2.1.1",
+  "root": "D:\\FinanceProject",
+  "profile": "full",
+  "seed": 2.6120601E+7,
+  "parallel": true,
+  "workers": 2,
+  "resume": true,
+  "strictToolboxes": true,
+  "minimumTraining": 200,
+  "refitEvery": 5,
+  "bootstrap": 999,
+  "simReplications": 1000,
+  "simBootstrap": 199,
+  "simHistory": 650,
+  "simStepsPerDay": 75,
+  "simCalibration": 200,
+  "simMaturities": 20,
+  "degradeReplications": 50,
+  "maxDegradePanels": 60,
+  "frequencies": [
+    1,
+    5,
+    10,
+    15
+  ],
+  "cutoff": 920,
+  "open": 555,
+  "close": 930,
+  "optionLabelShift": 1,
+  "spotLabelShift": 0,
+  "timingShifts": [
+    0,
+    1
+  ],
+  "barAges": [
+    0,
+    1,
+    5
+  ],
+  "primaryAge": 1,
+  "indexAge": 1,
+  "minDTE": 7,
+  "maxDTE": 35,
+  "stressDTE": [
+    1,
+    6
+  ],
+  "minStrikes": 5,
+  "maxLogGap": 0.04,
+  "rates": [
+    0,
+    0.04,
+    0.06,
+    0.08,
+    0.1
+  ],
+  "referenceRate": 0.06,
+  "priceRelative": [
+    0,
+    0.01,
+    0.03
+  ],
+  "priceAbsolute": 0.05,
+  "tailFractions": [
+    0.25,
+    0.75
+  ],
+  "forwardRelative": [
+    -0.001,
+    0,
+    0.001
+  ],
+  "blockLengths": [
+    25,
+    40,
+    60
+  ],
+  "blockLength": 40,
+  "alpha": 0.05,
+  "calibrationStart": "01-Jan-2019",
+  "testStart": "01-Jan-2020",
+  "endDate": "31-Dec-2020",
+  "autoExpiryMetadata": true,
+  "models": [
+    "Mean22",
+    "EWMA",
+    "HAR",
+    "Ridge",
+    "ElasticNet",
+    "Bag",
+    "Boost",
+    "GammaLog"
+  ],
+  "font": "Times New Roman",
+  "fontSize": 12,
+  "figureWidth": 7.2,
+  "figureHeight": 8.8,
+  "paperFigureLimit": 10,
+  "paperTableLimit": 10,
+  "daysPerYear": 365,
+  "numericFloor": 1E-12,
+  "solverTolerance": 1E-8,
+  "maxExtractionDepth": 8,
+  "maxUncompressedGB": 15,
+  "paths": {
+    "metadata": "D:\\FinanceProject\\Finance_Revision_2_1_1_Output\\run_b119384ed2e00823\\metadata",
+    "cache": "D:\\FinanceProject\\Finance_Revision_2_1_1_Output\\run_b119384ed2e00823\\cache",
+    "results": "D:\\FinanceProject\\Finance_Revision_2_1_1_Output\\run_b119384ed2e00823\\results",
+    "figures": "D:\\FinanceProject\\Finance_Revision_2_1_1_Output\\run_b119384ed2e00823\\figures",
+    "tables": "D:\\FinanceProject\\Finance_Revision_2_1_1_Output\\run_b119384ed2e00823\\tables",
+    "reports": "D:\\FinanceProject\\Finance_Revision_2_1_1_Output\\run_b119384ed2e00823\\reports",
+    "logs": "D:\\FinanceProject\\Finance_Revision_2_1_1_Output\\run_b119384ed2e00823\\logs",
+    "extracted": "D:\\FinanceProject\\extracted"
+  },
+  "runID": "20261206_122417",
+  "hasStats": true,
+  "hasParallel": 1,
+  "hasEconometrics": true,
+  "matlabVersion": "24.2.0.2740171 (R2024b) Update 1",
+  "poolWorkers": 2,
+  "codeHash": "8e7ff3736244ad4b43d58c51f23c82aa9018f1a0787cede57145386b0946248a",
+  "inputHashes": [
+    "5d2e79dc4a3a58f5091c0950221a370f0ec68117295e0c95bb0986d66e032722",
+    "056e7331c1fda5625167fbb38aed31f7fbc22cb864c31bf8c41c887700e9023e"
+  ],
+  "expiryOverrideHash": "none",
+  "signature": "b119384ed2e0082302f954bc513e50fbe367a53eeee16566b974c124b65e05fe",
+  "schemaVersion": 3,
+  "newSimulationReplications": 1000,
+  "newSimulationCalibration": 200,
+  "auditHistories": [
+    650,
+    2600
+  ],
+  "auditHorizons": [
+    1,
+    20
+  ],
+  "hacLags": [
+    20,
+    40,
+    60
+  ],
+  "ordinaryGapMinutes": 10,
+  "maxPathBridge": 15,
+  "eventWindowShift": 0,
+  "repairEnvelope": true,
+  "priceRepairGuard": 1E-6,
+  "fixedVarianceFloor": 1E-12,
+  "lpTolerance": 1E-8,
+  "requireCompleteScenarios": true,
+  "diagnosticLogBootstrap": false,
+  "pngDPI": 600,
+  "tuningFreeze": "01-Jan-2019",
+  "checkOnly": false,
+  "events": [
+    {
+      "Date": "13-Mar-2020",
+      "StartMinute": 562,
+      "EndMinute": 622,
+      "Basis": "NSE circuit-breaker and reopening auction; vendor-aligned"
+    },
+    {
+      "Date": "23-Mar-2020",
+      "StartMinute": 599,
+      "EndMinute": 658,
+      "Basis": "NSE circuit-breaker and reopening auction; vendor-aligned"
+    }
+  ],
+  "baselineFile": "D:\\FinanceProject\\results\\study_20261203_233329.mat",
+  "baselineHash": "37b5912081911af5eb5ca884551ef1595fea6449b008081e4fcec5fc495f6ef3",
+  "baselineSignature": "50d2fee0cd2d62a7225da1debd1fc4084987882f1178d2727873b6b602a35bc6",
+  "spotSourceHash": "b4b85fb6b31eb554e3a38627b3e83eb7b47e55cc45b344cfb308437f2178ba56"
+}

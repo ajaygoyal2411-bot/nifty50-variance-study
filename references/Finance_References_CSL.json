@@ -1,0 +1,1181 @@
+[
+  {
+    "id": "Zhang202126",
+    "type": "article-journal",
+    "title": "Inference for variance risk premium",
+    "author": [
+      {
+        "family": "Zhang",
+        "given": "Shuang"
+      },
+      {
+        "family": "Chen",
+        "given": "Song Xi"
+      },
+      {
+        "family": "Lu",
+        "given": "Lei"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "China Finance Review International",
+    "volume": "11",
+    "issue": "1",
+    "page": "26 – 52",
+    "DOI": "10.1108/CFRI-04-2020-0044"
+  },
+  {
+    "id": "BrittenJonesNeuberger2000",
+    "type": "article-journal",
+    "title": "Option Prices, Implied Price Processes, and Stochastic Volatility",
+    "author": [
+      {
+        "family": "Britten‐Jones",
+        "given": "Mark"
+      },
+      {
+        "family": "Neuberger",
+        "given": "Anthony"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2000
+        ]
+      ]
+    },
+    "container-title": "The Journal of Finance",
+    "page": "839-866",
+    "DOI": "10.1111/0022-1082.00228",
+    "volume": "55",
+    "issue": "2"
+  },
+  {
+    "id": "BollerslevTauchenZhou2009",
+    "type": "article-journal",
+    "title": "Expected Stock Returns and Variance Risk Premia",
+    "author": [
+      {
+        "family": "Bollerslev",
+        "given": "Tim"
+      },
+      {
+        "family": "Tauchen",
+        "given": "George"
+      },
+      {
+        "family": "Zhou",
+        "given": "Hao"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "container-title": "Review of Financial Studies",
+    "page": "4463-4492",
+    "DOI": "10.1093/rfs/hhp008",
+    "volume": "22",
+    "issue": "11"
+  },
+  {
+    "id": "Jain2019150",
+    "type": "article-journal",
+    "title": "Indian equity options: Smile, risk premiums, and efficiency",
+    "author": [
+      {
+        "family": "Jain",
+        "given": "Sonali"
+      },
+      {
+        "family": "Varma",
+        "given": "Jayanth R."
+      },
+      {
+        "family": "Agarwalla",
+        "given": "Sobhesh Kumar"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "container-title": "Journal of Futures Markets",
+    "volume": "39",
+    "issue": "2",
+    "page": "150 – 163",
+    "DOI": "10.1002/fut.21971"
+  },
+  {
+    "id": "Mishra201667",
+    "type": "article-journal",
+    "title": "Looking into the relationship between implied and realized volatility: a study on S&P CNX Nifty index option",
+    "author": [
+      {
+        "family": "Mishra",
+        "given": "Alok Kumar"
+      },
+      {
+        "family": "Panda",
+        "given": "Siba Prasad"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "container-title": "Eurasian Economic Review",
+    "volume": "6",
+    "issue": "1",
+    "page": "67 – 96",
+    "DOI": "10.1007/s40822-015-0031-8"
+  },
+  {
+    "id": "Christensen20231680",
+    "type": "article-journal",
+    "title": "A Machine Learning Approach to Volatility Forecasting",
+    "author": [
+      {
+        "family": "Christensen",
+        "given": "Kim"
+      },
+      {
+        "family": "Siggaard",
+        "given": "Mathias"
+      },
+      {
+        "family": "Veliyev",
+        "given": "Bezirgen"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "container-title": "Journal of Financial Econometrics",
+    "volume": "21",
+    "issue": "5",
+    "page": "1680 – 1727",
+    "DOI": "10.1093/jjfinec/nbac020"
+  },
+  {
+    "id": "Chassot2026330",
+    "type": "article-journal",
+    "title": "HARd to beat: The overlooked impact of rolling windows in the era of machine learning",
+    "author": [
+      {
+        "family": "Chassot",
+        "given": "Jonathan"
+      },
+      {
+        "family": "Audrino",
+        "given": "Francesco"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "International Journal of Forecasting",
+    "volume": "42",
+    "issue": "2",
+    "page": "330 – 343",
+    "DOI": "10.1016/j.ijforecast.2025.06.003"
+  },
+  {
+    "id": "Bandi20203466",
+    "type": "article-journal",
+    "title": "Zeros",
+    "author": [
+      {
+        "family": "Bandi",
+        "given": "Federico M."
+      },
+      {
+        "family": "Kolokolov",
+        "given": "Aleksey"
+      },
+      {
+        "family": "Pirino",
+        "given": "Davide"
+      },
+      {
+        "family": "Renò",
+        "given": "Roberto"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "container-title": "Management Science",
+    "volume": "66",
+    "issue": "8",
+    "page": "3466 – 3479",
+    "DOI": "10.1287/mnsc.2019.3527"
+  },
+  {
+    "id": "Fengler2015242",
+    "type": "article-journal",
+    "title": "Semi-nonparametric estimation of the call-option price surface under strike and time-to-expiry no-arbitrage constraints",
+    "author": [
+      {
+        "family": "Fengler",
+        "given": "Matthias R."
+      },
+      {
+        "family": "Hin",
+        "given": "Lin-Yee"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "container-title": "Journal of Econometrics",
+    "volume": "184",
+    "issue": "2",
+    "page": "242 – 261",
+    "DOI": "10.1016/j.jeconom.2014.09.003"
+  },
+  {
+    "id": "Bertsimas2002358",
+    "type": "article-journal",
+    "title": "On the relation between option and stock prices: A convex optimization approach",
+    "author": [
+      {
+        "family": "Bertsimas",
+        "given": "Dimitris"
+      },
+      {
+        "family": "Popescu",
+        "given": "Ioana"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "container-title": "Operations Research",
+    "volume": "50",
+    "issue": "2",
+    "page": "358 – 374",
+    "DOI": "10.1287/opre.50.2.358.424"
+  },
+  {
+    "id": "Kambouroudis20211618",
+    "type": "article-journal",
+    "title": "Forecasting realized volatility: The role of implied volatility, leverage effect, overnight returns, and volatility of realized volatility",
+    "author": [
+      {
+        "family": "Kambouroudis",
+        "given": "Dimos S."
+      },
+      {
+        "family": "McMillan",
+        "given": "David G."
+      },
+      {
+        "family": "Tsakou",
+        "given": "Katerina"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "Journal of Futures Markets",
+    "volume": "41",
+    "issue": "10",
+    "page": "1618 – 1639",
+    "DOI": "10.1002/fut.22241"
+  },
+  {
+    "id": "Fitzenberger1998235",
+    "type": "article-journal",
+    "title": "The moving blocks bootstrap and robust inference for linear least squares and quantile regressions",
+    "author": [
+      {
+        "family": "Fitzenberger",
+        "given": "Bernd"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1998
+        ]
+      ]
+    },
+    "container-title": "Journal of Econometrics",
+    "volume": "82",
+    "issue": "2",
+    "page": "235 – 287",
+    "DOI": "10.1016/S0304-4076(97)00058-4"
+  },
+  {
+    "id": "Sankar2020321",
+    "type": "article-journal",
+    "title": "Dynamics of variance risk premium: Evidence from India",
+    "author": [
+      {
+        "family": "Sankar",
+        "given": "Ganesh"
+      },
+      {
+        "family": "Ramachandran",
+        "given": "Shankar"
+      },
+      {
+        "family": "Lukose P J",
+        "given": "Jijo"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "container-title": "International Review of Economics and Finance",
+    "volume": "70",
+    "page": "321 – 334",
+    "DOI": "10.1016/j.iref.2020.06.010"
+  },
+  {
+    "id": "Bhattacharyya200938",
+    "type": "article-journal",
+    "title": "Optimal sampling frequency for volatility forecast models for the Indian stock markets",
+    "author": [
+      {
+        "family": "Bhattacharyya",
+        "given": "Malay"
+      },
+      {
+        "family": "Kumar M",
+        "given": "Dileep"
+      },
+      {
+        "family": "Kumar",
+        "given": "Ramesh"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "container-title": "Journal of Forecasting",
+    "volume": "28",
+    "issue": "1",
+    "page": "38 – 54",
+    "DOI": "10.1002/for.1080"
+  },
+  {
+    "id": "Liu2007887",
+    "type": "article-journal",
+    "title": "Bid-ask spread, strike prices and risk-neutral densities",
+    "author": [
+      {
+        "family": "Liu",
+        "given": "Xiaoquan"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "container-title": "Applied Financial Economics",
+    "volume": "17",
+    "issue": "11",
+    "page": "887 – 900",
+    "DOI": "10.1080/09603100600829105"
+  },
+  {
+    "id": "Monteiro202041",
+    "type": "article-journal",
+    "title": "Conditional risk-neutral density from option prices by local polynomial kernel smoothing with no-arbitrage constraints",
+    "author": [
+      {
+        "family": "Monteiro",
+        "given": "Ana M."
+      },
+      {
+        "family": "Santos",
+        "given": "Antonio A. F."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "container-title": "Review of Derivatives Research",
+    "volume": "23",
+    "issue": "1",
+    "page": "41 – 61",
+    "DOI": "10.1007/s11147-019-09156-x"
+  },
+  {
+    "id": "CarrWu2009",
+    "type": "article-journal",
+    "title": "Variance risk premiums",
+    "author": [
+      {
+        "family": "Carr",
+        "given": "Peter"
+      },
+      {
+        "family": "Wu",
+        "given": "Liuren"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "container-title": "Review of Financial Studies",
+    "volume": "22",
+    "issue": "3",
+    "page": "1311-1341",
+    "DOI": "10.1093/rfs/hhn038"
+  },
+  {
+    "id": "Bhat2024",
+    "type": "dataset",
+    "title": "Nifty spot, futures and options one-minute data from 2017 to 2020",
+    "author": [
+      {
+        "family": "Bhat",
+        "given": "Aparna"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "publisher": "Zenodo",
+    "DOI": "10.5281/zenodo.10899828",
+    "note": "Version 1",
+    "version": "1"
+  },
+  {
+    "id": "Andersen2003",
+    "type": "article-journal",
+    "title": "Modeling and forecasting realized volatility",
+    "author": [
+      {
+        "family": "Andersen",
+        "given": "Torben G."
+      },
+      {
+        "family": "Bollerslev",
+        "given": "Tim"
+      },
+      {
+        "family": "Diebold",
+        "given": "Francis X."
+      },
+      {
+        "family": "Labys",
+        "given": "Paul"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "container-title": "Econometrica",
+    "volume": "71",
+    "issue": "2",
+    "page": "579-625",
+    "DOI": "10.1111/1468-0262.00418"
+  },
+  {
+    "id": "JiangTian2005",
+    "type": "article-journal",
+    "title": "The model-free implied volatility and its information content",
+    "author": [
+      {
+        "family": "Jiang",
+        "given": "George J."
+      },
+      {
+        "family": "Tian",
+        "given": "Yisong S."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "container-title": "Review of Financial Studies",
+    "volume": "18",
+    "issue": "4",
+    "page": "1305-1342",
+    "DOI": "10.1093/rfs/hhi027"
+  },
+  {
+    "id": "Davis2014",
+    "type": "article-journal",
+    "title": "Arbitrage bounds for prices of weighted variance swaps",
+    "author": [
+      {
+        "family": "Davis",
+        "given": "Mark"
+      },
+      {
+        "family": "Obłój",
+        "given": "Jan"
+      },
+      {
+        "family": "Raval",
+        "given": "Vimal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "container-title": "Mathematical Finance",
+    "volume": "24",
+    "issue": "4",
+    "page": "821-854",
+    "DOI": "10.1111/mafi.12021"
+  },
+  {
+    "id": "Corsi2009",
+    "type": "article-journal",
+    "title": "A simple approximate long-memory model of realized volatility",
+    "author": [
+      {
+        "family": "Corsi",
+        "given": "Fulvio"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "container-title": "Journal of Financial Econometrics",
+    "volume": "7",
+    "issue": "2",
+    "page": "174-196",
+    "DOI": "10.1093/jjfinec/nbp001"
+  },
+  {
+    "id": "Duan1983",
+    "type": "article-journal",
+    "title": "Smearing estimate: A nonparametric retransformation method",
+    "author": [
+      {
+        "family": "Duan",
+        "given": "Naihua"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1983
+        ]
+      ]
+    },
+    "container-title": "Journal of the American Statistical Association",
+    "volume": "78",
+    "issue": "383",
+    "page": "605-610",
+    "DOI": "10.1080/01621459.1983.10478017"
+  },
+  {
+    "id": "HoerlKennard1970",
+    "type": "article-journal",
+    "title": "Ridge regression: Biased estimation for nonorthogonal problems",
+    "author": [
+      {
+        "family": "Hoerl",
+        "given": "Arthur E."
+      },
+      {
+        "family": "Kennard",
+        "given": "Robert W."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1970
+        ]
+      ]
+    },
+    "container-title": "Technometrics",
+    "volume": "12",
+    "issue": "1",
+    "page": "55-67",
+    "DOI": "10.1080/00401706.1970.10488634"
+  },
+  {
+    "id": "ZouHastie2005",
+    "type": "article-journal",
+    "title": "Regularization and variable selection via the elastic net",
+    "author": [
+      {
+        "family": "Zou",
+        "given": "Hui"
+      },
+      {
+        "family": "Hastie",
+        "given": "Trevor"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "container-title": "Journal of the Royal Statistical Society: Series B",
+    "volume": "67",
+    "issue": "2",
+    "page": "301-320",
+    "DOI": "10.1111/j.1467-9868.2005.00503.x"
+  },
+  {
+    "id": "Breiman1996",
+    "type": "article-journal",
+    "title": "Bagging predictors",
+    "author": [
+      {
+        "family": "Breiman",
+        "given": "Leo"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1996
+        ]
+      ]
+    },
+    "container-title": "Machine Learning",
+    "volume": "24",
+    "issue": "2",
+    "page": "123-140",
+    "DOI": "10.1007/BF00058655"
+  },
+  {
+    "id": "Friedman2001",
+    "type": "article-journal",
+    "title": "Greedy function approximation: A gradient boosting machine",
+    "author": [
+      {
+        "family": "Friedman",
+        "given": "Jerome H."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "container-title": "Annals of Statistics",
+    "volume": "29",
+    "issue": "5",
+    "page": "1189-1232",
+    "DOI": "10.1214/aos/1013203451"
+  },
+  {
+    "id": "NelderWedderburn1972",
+    "type": "article-journal",
+    "title": "Generalized linear models",
+    "author": [
+      {
+        "family": "Nelder",
+        "given": "John A."
+      },
+      {
+        "family": "Wedderburn",
+        "given": "Robert W. M."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1972
+        ]
+      ]
+    },
+    "container-title": "Journal of the Royal Statistical Society: Series A",
+    "volume": "135",
+    "issue": "3",
+    "page": "370-384",
+    "DOI": "10.2307/2344614"
+  },
+  {
+    "id": "NeweyWest1987",
+    "type": "article-journal",
+    "title": "A simple, positive semi-definite, heteroskedasticity and autocorrelation consistent covariance matrix",
+    "author": [
+      {
+        "family": "Newey",
+        "given": "Whitney K."
+      },
+      {
+        "family": "West",
+        "given": "Kenneth D."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1987
+        ]
+      ]
+    },
+    "container-title": "Econometrica",
+    "volume": "55",
+    "issue": "3",
+    "page": "703-708",
+    "DOI": "10.2307/1913610"
+  },
+  {
+    "id": "Patton2011",
+    "type": "article-journal",
+    "title": "Volatility forecast comparison using imperfect volatility proxies",
+    "author": [
+      {
+        "family": "Patton",
+        "given": "Andrew J."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "container-title": "Journal of Econometrics",
+    "volume": "160",
+    "issue": "1",
+    "page": "246-256",
+    "DOI": "10.1016/j.jeconom.2010.03.034"
+  },
+  {
+    "id": "CampbellThompson2008",
+    "type": "article-journal",
+    "title": "Predicting excess stock returns out of sample: Can anything beat the historical average?",
+    "author": [
+      {
+        "family": "Campbell",
+        "given": "John Y."
+      },
+      {
+        "family": "Thompson",
+        "given": "Samuel B."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "container-title": "Review of Financial Studies",
+    "volume": "21",
+    "issue": "4",
+    "page": "1509-1531",
+    "DOI": "10.1093/rfs/hhm055"
+  },
+  {
+    "id": "PolitisRomano1991",
+    "type": "report",
+    "title": "A circular block-resampling procedure for stationary data",
+    "author": [
+      {
+        "family": "Politis",
+        "given": "Dimitris N."
+      },
+      {
+        "family": "Romano",
+        "given": "Joseph P."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1991
+        ]
+      ]
+    },
+    "publisher": "Stanford University, Department of Statistics",
+    "URL": "https://statistics.stanford.edu/technical-reports/circular-block-resampling-procedure-stationary-data",
+    "note": "Technical Report EFS NSF 370",
+    "number": "EFS NSF 370",
+    "genre": "Technical report"
+  },
+  {
+    "id": "Holm1979",
+    "type": "article-journal",
+    "title": "A simple sequentially rejective multiple test procedure",
+    "author": [
+      {
+        "family": "Holm",
+        "given": "Sture"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1979
+        ]
+      ]
+    },
+    "container-title": "Scandinavian Journal of Statistics",
+    "volume": "6",
+    "issue": "2",
+    "page": "65-70",
+    "URL": "https://www.jstor.org/stable/4615733"
+  },
+  {
+    "id": "Cox1985",
+    "type": "article-journal",
+    "title": "A theory of the term structure of interest rates",
+    "author": [
+      {
+        "family": "Cox",
+        "given": "John C."
+      },
+      {
+        "family": "Ingersoll",
+        "given": "Jonathan E.",
+        "suffix": "Jr."
+      },
+      {
+        "family": "Ross",
+        "given": "Stephen A."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1985
+        ]
+      ]
+    },
+    "container-title": "Econometrica",
+    "volume": "53",
+    "issue": "2",
+    "page": "385-407",
+    "DOI": "10.2307/1911242"
+  },
+  {
+    "id": "Wilson1927",
+    "type": "article-journal",
+    "title": "Probable inference, the law of succession, and statistical inference",
+    "author": [
+      {
+        "family": "Wilson",
+        "given": "Edwin B."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1927
+        ]
+      ]
+    },
+    "container-title": "Journal of the American Statistical Association",
+    "volume": "22",
+    "issue": "158",
+    "page": "209-212",
+    "DOI": "10.1080/01621459.1927.10502953"
+  },
+  {
+    "id": "PapagelisDotsis2025",
+    "type": "article-journal",
+    "title": "The variance risk premium over trading and nontrading periods",
+    "author": [
+      {
+        "family": "Papagelis",
+        "given": "Lucas"
+      },
+      {
+        "family": "Dotsis",
+        "given": "George"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "Journal of Futures Markets",
+    "volume": "45",
+    "issue": "7",
+    "page": "752-770",
+    "DOI": "10.1002/fut.22589"
+  },
+  {
+    "id": "Figlewski2010",
+    "type": "chapter",
+    "title": "Estimating the Implied Risk‐Neutral Density for the US Market Portfolio",
+    "author": [
+      {
+        "family": "Figlewski",
+        "given": "Stephen"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "container-title": "Volatility and Time Series Econometrics: Essays in Honor of Robert Engle",
+    "page": "323-353",
+    "DOI": "10.1093/acprof:oso/9780199549498.003.0015",
+    "publisher": "Oxford University Press",
+    "publisher-place": "Oxford",
+    "editor": [
+      {
+        "family": "Bollerslev",
+        "given": "Tim"
+      },
+      {
+        "family": "Russell",
+        "given": "Jeffrey R."
+      },
+      {
+        "family": "Watson",
+        "given": "Mark W."
+      }
+    ]
+  },
+  {
+    "id": "Branco2024",
+    "type": "article-journal",
+    "title": "Forecasting realized volatility: Does anything beat linear models?",
+    "author": [
+      {
+        "family": "Branco",
+        "given": "Rafael R."
+      },
+      {
+        "family": "Rubesam",
+        "given": "Alexandre"
+      },
+      {
+        "family": "Zevallos",
+        "given": "Mauricio"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "container-title": "Journal of Empirical Finance",
+    "volume": "78",
+    "page": "101524",
+    "DOI": "10.1016/j.jempfin.2024.101524"
+  },
+  {
+    "id": "Kilic2026",
+    "type": "report",
+    "title": "Linear and nonlinear econometric models versus machine-learning models: Evidence from realized-volatility forecasting",
+    "author": [
+      {
+        "family": "Kilic",
+        "given": "Rehim"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "publisher": "Board of Governors of the Federal Reserve System",
+    "DOI": "10.17016/FEDS.2025.061r1",
+    "note": "Finance and Economics Discussion Series 2025-061r1; revised September 2026; working paper",
+    "collection-title": "Finance and Economics Discussion Series",
+    "number": "2025-061r1",
+    "genre": "Working paper"
+  },
+  {
+    "id": "DieboldMariano1995",
+    "type": "article-journal",
+    "title": "Comparing Predictive Accuracy",
+    "author": [
+      {
+        "family": "Diebold",
+        "given": "Francis X."
+      },
+      {
+        "family": "Mariano",
+        "given": "Roberto S."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1995
+        ]
+      ]
+    },
+    "container-title": "Journal of Business & Economic Statistics",
+    "page": "253-263",
+    "DOI": "10.1080/07350015.1995.10524599",
+    "volume": "13",
+    "issue": "3"
+  },
+  {
+    "id": "HansenLundeNason2011",
+    "type": "article-journal",
+    "title": "The Model Confidence Set",
+    "author": [
+      {
+        "family": "Hansen",
+        "given": "Peter R."
+      },
+      {
+        "family": "Lunde",
+        "given": "Asger"
+      },
+      {
+        "family": "Nason",
+        "given": "James M."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "container-title": "Econometrica",
+    "volume": "79",
+    "issue": "2",
+    "page": "453-497",
+    "DOI": "10.3982/ECTA5771"
+  },
+  {
+    "id": "PattonZhang2026",
+    "type": "article-journal",
+    "title": "Bespoke realized volatility: Tailored measures of risk for volatility prediction",
+    "author": [
+      {
+        "family": "Patton",
+        "given": "Andrew J."
+      },
+      {
+        "family": "Zhang",
+        "given": "Haozhe"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "Journal of Econometrics",
+    "volume": "254",
+    "page": "106122",
+    "DOI": "10.1016/j.jeconom.2025.106122"
+  },
+  {
+    "id": "NSEIndiaVIX",
+    "type": "report",
+    "title": "India VIX: computation methodology",
+    "author": [
+      {
+        "literal": "National Stock Exchange of India"
+      }
+    ],
+    "publisher": "National Stock Exchange of India",
+    "URL": "https://archives.nseindia.com/content/indices/white_paper_IndiaVIX.pdf",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          7
+        ]
+      ]
+    }
+  }
+]

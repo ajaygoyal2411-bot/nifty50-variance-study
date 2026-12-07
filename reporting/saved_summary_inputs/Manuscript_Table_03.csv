@@ -1,0 +1,9 @@
+Model,Specification and candidate settings
+Recent-target mean,Arithmetic average of the latest 22 eligible matured targets
+Exponentially weighted target mean,All eligible matured targets; successive retained observations receive decay factor 0.97
+Augmented logarithmic HAR,Ordinary least squares for the logarithm of the target; training-residual smearing
+Ridge logarithmic regression,"Sum-of-squares objective plus an unnormalised squared-coefficient penalty; candidates 0.01, 0.1 and 1; intercept unpenalised. Selected penalties: 1, 1 and 0.01 at 5, 10 and 20 sessions."
+Elastic-net logarithmic regression,"Equal mixing of absolute and squared coefficient penalties; candidates 0.01, 0.1 and 1 under the software’s normalised loss convention; intercept unpenalised. Selected penalty: 0.01 at all three horizons."
+Bagged regression trees,"Log target; 100 trees, maximum 16 splits; minimum leaf-size candidates 25 and 10; two predictors sampled at a split. Selected leaf size: 10 at all horizons."
+Least-squares boosted trees,"Log target; 100 trees, maximum 16 splits; paired leaf-size/learning-rate candidates (25, 0.03) and (10, 0.10); two predictors sampled at a split. Selected pairs: (25, 0.03), (10, 0.10) and (10, 0.10) at 5, 10 and 20 sessions."
+Gamma log-link regression,Positive arithmetic-mean sensitivity model with the same predictors and an estimated intercept; no logarithmic retransformation correction

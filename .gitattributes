@@ -1,0 +1,5 @@
+# Preserve packaged bytes across Windows/macOS/Linux checkout.
+# Source and reporting checksums are byte-based, including line endings.
+* -text
+*.png binary
+*.pdf binary

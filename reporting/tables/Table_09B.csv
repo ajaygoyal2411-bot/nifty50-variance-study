@@ -1,0 +1,11 @@
+Quantity,Result
+Year,2020
+Common panels,1
+Unique expiry episodes,1
+Strict observations and strict option allowances,0.001465
+Revised observations only,-0.000395
+Repaired option allowances only,0.001465
+Both revisions,-0.000395
+Matched observed-payoff effect,-0.001860
+Matched option-allowance effect,0.000000
+Interaction,0.000000

@@ -1,0 +1,9 @@
+Model,Quasi-likelihood loss,Root mean squared error,Mean absolute error,Signed bias,Relative R²
+Recent-target mean,-2.8788,0.010264,0.005016,-0.000066,0.000
+Weighted-target mean,-2.1789,0.009311,0.004952,-0.000171,0.177
+Augmented log-HAR,-4.3538,0.009740,0.003236,-0.001349,0.100
+Ridge regression,-4.3535,0.009720,0.003233,-0.001355,0.103
+Elastic-net regression,-4.3419,0.008870,0.003109,-0.001627,0.253
+Bagged trees,-3.4609,0.008762,0.003440,-0.002159,0.271
+Boosted trees,-3.2546,0.009764,0.004402,-0.001225,0.095
+Gamma log-link,-4.3604,0.020026,0.004489,0.000148,-2.806
